@@ -2,13 +2,13 @@
 
 A visitor and access-management platform for multi-office organisations. Guests request visits, hosts and reception approve and manage them, and door access, QR and PIN credentials, notifications and an audit trail are coordinated around each visit.
 
-> **This is the public showcase.** It holds the write-up, screenshots and a live demo. The source code is private; see [Source access](#source-access).
+> **This is the public showcase.** It holds the write-up, screenshots and a live demo. The source code is private; see [Source access](#source-access). A company-neutral edition of the same code is public: [gms-saas](https://github.com/DawitBK/gms-saas).
 
 | | |
 |---|---|
 | **What it is** | Visitor management with approvals, escalation, door-access credentials and real-time reception tools |
 | **Stack** | TypeScript, Express 5, Sequelize, PostgreSQL, Next.js 16 (React 19), Redis and BullMQ, Socket.IO |
-| **Quality** | 605 automated tests in 61 suites (test report generated and checked in CI), an OpenAPI coverage gate, Docker image smoke tests |
+| **Quality** | 746 automated tests in 78 suites (test report generated and checked in CI), an OpenAPI coverage gate, Docker image smoke tests |
 | **Live demo** | [Open it from the portfolio](https://dawitbkportfolio.vercel.app/#demos), which shows whether the demo server is online and has the sandbox login |
 | **My role** | Architect and lead engineer: requirements, design, build, QA and UAT, go-live and training of the IT staff who run it |
 
@@ -71,7 +71,7 @@ flowchart LR
 
 ## Quality and operations
 
-- 605 automated tests, with the status report generated from the test run and checked in CI so the documented count cannot drift.
+- 746 automated tests, with the status report generated from the test run and checked in CI so the documented count cannot drift.
 - CI jobs: type-check, backend tests against a migrated database, frontend lint and production build, OpenAPI coverage, and Docker image builds.
 - Taken through QA and user acceptance testing, then live on the organisation's own server behind a reverse proxy, with the IT staff trained to operate it.
 - Releases are signed, preflight-checked and backed up first, with rollback.
