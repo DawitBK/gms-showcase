@@ -8,7 +8,7 @@ A visitor and access-management platform for multi-office organisations. Guests 
 |---|---|
 | **What it is** | Visitor management with approvals, escalation, door-access credentials and real-time reception tools |
 | **Stack** | TypeScript, Express 5, Sequelize, PostgreSQL, Next.js 16 (React 19), Redis and BullMQ, Socket.IO |
-| **Quality** | 746 automated tests in 78 suites (test report generated and checked in CI), an OpenAPI coverage gate, Docker image smoke tests |
+| **Quality** | 829 automated tests in 90 suites (test report generated and checked in CI), an OpenAPI coverage gate, Docker image smoke tests |
 | **Live demo** | [Open it from the portfolio](https://dawitbkportfolio.vercel.app/#demos), which shows whether the demo server is online and has the sandbox login |
 | **My role** | Architect and lead engineer: requirements, design, build, QA and UAT, go-live and training of the IT staff who run it |
 
@@ -71,7 +71,7 @@ flowchart LR
 
 ## Quality and operations
 
-- 746 automated tests, with the status report generated from the test run and checked in CI so the documented count cannot drift.
+- 829 automated tests, with the status report generated from the test run and checked in CI so the documented count cannot drift.
 - CI jobs: type-check, backend tests against a migrated database, frontend lint and production build, OpenAPI coverage, and Docker image builds.
 - Taken through QA and user acceptance testing, then live on the organisation's own server behind a reverse proxy, with the IT staff trained to operate it.
 - Releases are signed, preflight-checked and backed up first, with rollback.
